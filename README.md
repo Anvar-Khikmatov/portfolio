@@ -25,10 +25,10 @@ Personal developer portfolio highlighting 6 projects across full-stack, systems 
 |---------|----------|------|
 | Ice Cream Catalog | Telegram · Full-stack | Supabase, Telegram API |
 | Job Filter Bot | Telegram · Bot · AI | Node.js, Gemini API, GitHub Actions |
+| Velora Eyewear | Rest API · Tailwind | React Router |
+| printf · BST  | Algorithms · C | Recursion, Memory management |
+| CV Builder | React | html2pdf |
 | BookHaven Library | Frontend · OOP | localStorage, CSS Grid |
-| printf Implementation | Systems · C | Variadic functions, memory management |
-| BST Library | DSA · Algorithms | Recursion, tree traversals |
-| Caravan Kitchen | SPA · Vanilla JS | ES6 Modules, DOM API |
 
 📌 *Each project has its own README with setup instructions.*
 
