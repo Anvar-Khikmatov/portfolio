@@ -2,9 +2,9 @@
 
 ## About
 
-Personal developer portfolio highlighting 6 projects across full-stack, systems programming, DSA, and frontend. Built from scratch without frameworks — focuses on clean semantics, responsive layout, and accessibility.
+Personal developer portfolio highlighting 7 projects across full-stack, systems programming, DSA, and frontend. Built from scratch without frameworks - focuses on clean semantics, responsive layout, and accessibility.
 
-**Live site:** [anvar-khikmatov.github.io/homepage](https://anvar-khikmatov.github.io/homepage)
+**Live site:**  [View](https://anvar-cv.vercel.app/)
 
 ---
 
